@@ -1,0 +1,48 @@
+{
+  "name": "@jaysingh86/sonar-precheck",
+  "version": "0.1.0",
+  "description": "Predicts whether a SonarQube quality gate will pass before you merge, by linting the changed files with eslint-plugin-sonarjs and the rules SonarJS wraps.",
+  "keywords": [
+    "sonarqube",
+    "sonarjs",
+    "eslint",
+    "quality-gate",
+    "ci"
+  ],
+  "license": "UNLICENSED",
+  "author": "Jay Singh",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jaykksingh/squadcompass-shared.git",
+    "directory": "packages/sonar-precheck"
+  },
+  "homepage": "https://github.com/jaykksingh/squadcompass-shared/tree/main/packages/sonar-precheck#readme",
+  "type": "module",
+  "bin": {
+    "sonar-precheck": "bin/sonar-precheck.mjs"
+  },
+  "files": [
+    "bin",
+    "precheck.mjs",
+    "rules",
+    "README.md"
+  ],
+  "dependencies": {
+    "eslint": "9.39.5",
+    "eslint-plugin-import": "2.32.0",
+    "eslint-plugin-jsx-a11y": "6.10.2",
+    "eslint-plugin-react": "7.37.5",
+    "eslint-plugin-react-hooks": "5.2.0",
+    "eslint-plugin-sonarjs": "4.2.2",
+    "eslint-plugin-unicorn": "62.0.0",
+    "sonarjs-server": "npm:eslint-plugin-sonarjs@3.0.5",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.72.1"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

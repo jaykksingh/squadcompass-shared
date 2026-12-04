@@ -1,0 +1,52 @@
+{
+  "name": "@jaysingh86/utils",
+  "version": "0.1.0",
+  "description": "Small dependency-free helpers: URL and id guards, email typo hints, semver, geo and polyline, log redaction, concurrency, CSV.",
+  "keywords": [
+    "url",
+    "csv",
+    "redaction",
+    "polyline",
+    "semver"
+  ],
+  "license": "UNLICENSED",
+  "author": "Jay Singh",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jaykksingh/squadcompass-shared.git",
+    "directory": "packages/utils"
+  },
+  "homepage": "https://github.com/jaykksingh/squadcompass-shared/tree/main/packages/utils#readme",
+  "type": "commonjs",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean --target es2020 --tsconfig ../../tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

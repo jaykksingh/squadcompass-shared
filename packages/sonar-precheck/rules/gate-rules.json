@@ -1,0 +1,1702 @@
+[
+ {
+  "id": "S3799",
+  "name": "Destructuring patterns should not be empty",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6821",
+  "name": "DOM elements with ARIA roles should have a valid non-abstract role",
+  "imp": "R:MEDIUM,M:LOW",
+  "params": {}
+ },
+ {
+  "id": "S6822",
+  "name": "No redundant ARIA role",
+  "imp": "R:LOW,M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6823",
+  "name": "DOM elements with the `aria-activedescendant` property should be accessible via the tab key",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6824",
+  "name": "No ARIA role or property for unsupported DOM elements",
+  "imp": "R:LOW,M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S1143",
+  "name": "Jump statements should not occur in \"finally\" blocks",
+  "imp": "R:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S6825",
+  "name": "Focusable elements should not have \"aria-hidden\" attribute",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S2688",
+  "name": "\"NaN\" should not be used in comparisons",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S3776",
+  "name": "Cognitive Complexity of functions should not be too high",
+  "imp": "M:HIGH",
+  "params": {
+   "threshold": "15"
+  }
+ },
+ {
+  "id": "S6836",
+  "name": "\"case\" and \"default\" clauses should not contain lexical declarations",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S878",
+  "name": "Comma operator should not be used",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S2685",
+  "name": "\"arguments.caller\" and \"arguments.callee\" should not be used",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6807",
+  "name": "DOM elements with ARIA roles should have the required properties",
+  "imp": "R:LOW,M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6811",
+  "name": "DOM elements with ARIA role should only have supported properties",
+  "imp": "R:LOW,M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6819",
+  "name": "Prefer tag over ARIA role",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6746",
+  "name": "In React \"this.state\" should not be mutated directly",
+  "imp": "R:MEDIUM,M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6747",
+  "name": "JSX elements should not use unknown properties and attributes",
+  "imp": "R:LOW,M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6748",
+  "name": "React \"children\" should not be passed as prop",
+  "imp": "R:LOW,M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6861",
+  "name": "Mutable variables should not be exported",
+  "imp": "M:HIGH,R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6627",
+  "name": "Users should not use internal APIs",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6756",
+  "name": "\"setState\" should use a callback when referencing the previous state",
+  "imp": "R:MEDIUM,M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6757",
+  "name": "\"this\" should not be used in functional components",
+  "imp": "R:MEDIUM,M:LOW",
+  "params": {}
+ },
+ {
+  "id": "S1068",
+  "name": "Unused private class members should be removed",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S1186",
+  "name": "Functions should not be empty",
+  "imp": "M:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S6638",
+  "name": "Binary expressions should not always return the same value",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6750",
+  "name": "The return value of \"ReactDOM.render\" should not be used",
+  "imp": "R:MEDIUM,M:LOW",
+  "params": {}
+ },
+ {
+  "id": "S6843",
+  "name": "Interactive DOM elements should not have non-interactive ARIA roles",
+  "imp": "R:MEDIUM,M:LOW",
+  "params": {}
+ },
+ {
+  "id": "S6844",
+  "name": "Anchor tags should not be used as buttons",
+  "imp": "R:LOW,M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6845",
+  "name": "Non-interactive DOM elements should not have the `tabIndex` property",
+  "imp": "R:MEDIUM,M:LOW",
+  "params": {}
+ },
+ {
+  "id": "S6846",
+  "name": "DOM elements should not use the \"accesskey\" property",
+  "imp": "R:MEDIUM,M:LOW",
+  "params": {}
+ },
+ {
+  "id": "S3696",
+  "name": "Literals should not be thrown",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6840",
+  "name": "DOM elements should use the \"autocomplete\" attribute correctly",
+  "imp": "R:MEDIUM,M:LOW",
+  "params": {}
+ },
+ {
+  "id": "S6841",
+  "name": "\"tabIndex\" values should be 0 or -1",
+  "imp": "R:MEDIUM,M:LOW",
+  "params": {}
+ },
+ {
+  "id": "S6842",
+  "name": "Non-interactive DOM elements should not have interactive ARIA roles",
+  "imp": "R:MEDIUM,M:LOW",
+  "params": {}
+ },
+ {
+  "id": "S6847",
+  "name": "Non-interactive elements shouldn't have event handlers",
+  "imp": "R:LOW,M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6848",
+  "name": "Non-interactive DOM elements should not have an interactive handler",
+  "imp": "R:MEDIUM,M:LOW",
+  "params": {}
+ },
+ {
+  "id": "S6850",
+  "name": "Heading elements should have accessible content",
+  "imp": "R:MEDIUM,M:LOW",
+  "params": {}
+ },
+ {
+  "id": "S6851",
+  "name": "Images should have a non-redundant alternate description",
+  "imp": "R:LOW,M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6852",
+  "name": "Elements with an interactive role should support focus",
+  "imp": "R:MEDIUM,M:LOW",
+  "params": {}
+ },
+ {
+  "id": "S6853",
+  "name": "Label elements should have a text label and an associated control",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6859",
+  "name": "Imports should not use absolute paths",
+  "imp": "M:HIGH,R:LOW",
+  "params": {}
+ },
+ {
+  "id": "S1534",
+  "name": "Member names should not be duplicated within a class or object literal",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S1656",
+  "name": "Variables should not be self-assigned",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S905",
+  "name": "Non-empty statements should change control flow or have at least one side-effect",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S1751",
+  "name": "Loops with at most one iteration should be refactored",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S1788",
+  "name": "Function parameters with default values should be last",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S3812",
+  "name": "Parentheses should be used when negating \"in\" and \"instanceof\" operations",
+  "imp": "R:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S1763",
+  "name": "All code should be reachable",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S7060",
+  "name": "Module should not import itself",
+  "imp": "R:MEDIUM,M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S1314",
+  "name": "Octal values should not be used",
+  "imp": "M:BLOCKER",
+  "params": {}
+ },
+ {
+  "id": "S2430",
+  "name": "Constructor names should start with an upper case letter",
+  "imp": "M:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S3504",
+  "name": "Variables should be declared with \"let\" or \"const\"",
+  "imp": "M:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S6481",
+  "name": "React Context Provider values should have stable identities",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S2933",
+  "name": "Fields that are only assigned in the constructor should be \"readonly\"",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6788",
+  "name": "React's \"findDOMNode\" should not be used",
+  "imp": "R:LOW,M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6789",
+  "name": "React's \"isMounted\" should not be used",
+  "imp": "R:MEDIUM,M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S4123",
+  "name": "\"await\" should only be used with promises",
+  "imp": "M:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S6666",
+  "name": "Spread syntax should be used instead of \"apply()\"",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6544",
+  "name": "Promises should not be misused",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S4124",
+  "name": "Constructors should not be declared inside interfaces",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6660",
+  "name": "If statements should not be the only statement in else blocks",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6661",
+  "name": "Object spread syntax should be used instead of \"Object.assign\"",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S107",
+  "name": "Functions should not have too many parameters",
+  "imp": "M:MEDIUM",
+  "params": {
+   "maximumFunctionParameters": "7"
+  }
+ },
+ {
+  "id": "S108",
+  "name": "Nested blocks of code should not be left empty",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6679",
+  "name": "\"Number.isNaN()\" should be used to check for \"NaN\" value",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6557",
+  "name": "Ends of strings should be checked with \"startsWith()\" and \"endsWith()\"",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S7647",
+  "name": "Empty Angular lifecycle methods should be removed",
+  "imp": "M:BLOCKER",
+  "params": {}
+ },
+ {
+  "id": "S7648",
+  "name": "Components, Directives, and Pipes should use standalone architecture",
+  "imp": "M:BLOCKER",
+  "params": {}
+ },
+ {
+  "id": "S6438",
+  "name": "Comments inside JSX expressions should be enclosed in curly braces",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S7649",
+  "name": "Input bindings should not be aliased",
+  "imp": "M:BLOCKER",
+  "params": {}
+ },
+ {
+  "id": "S6435",
+  "name": "React \"render\" functions should return a value",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6676",
+  "name": "Calls to \".call()\" and \".apply()\" methods should not be redundant",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6791",
+  "name": "React legacy lifecycle methods should not be used",
+  "imp": "R:LOW,M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6550",
+  "name": "All enum members should be literals",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6671",
+  "name": "Literals should not be used for promise rejection",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6793",
+  "name": "ARIA properties in DOM elements should have valid values",
+  "imp": "R:MEDIUM,M:LOW",
+  "params": {}
+ },
+ {
+  "id": "S7641",
+  "name": "Angular lifecycle methods should be used in the correct context",
+  "imp": "M:BLOCKER",
+  "params": {}
+ },
+ {
+  "id": "S6790",
+  "name": "String references should not be used",
+  "imp": "R:LOW,M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6766",
+  "name": "JSX special characters should be escaped",
+  "imp": "R:MEDIUM,M:LOW",
+  "params": {}
+ },
+ {
+  "id": "S6763",
+  "name": "\"shouldComponentUpdate\" should not be defined when extending \"React.PureComponent\"",
+  "imp": "R:LOW,M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6523",
+  "name": "Optional chaining should not be used if returning \"undefined\" throws an error",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6643",
+  "name": "Prototypes of builtin objects should not be modified",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6522",
+  "name": "Import variables should not be reassigned",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6657",
+  "name": "Octal escape sequences should not be used",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6761",
+  "name": "\"children\" and \"dangerouslySetInnerHTML\" should not be used together",
+  "imp": "R:MEDIUM,M:LOW",
+  "params": {}
+ },
+ {
+  "id": "S6535",
+  "name": "Unnecessary character escapes should be removed",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6534",
+  "name": "Numbers should not lose precision",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6772",
+  "name": "Spacing between inline elements should be explicit",
+  "imp": "R:LOW,M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6583",
+  "name": "Enum members should not mix value types",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S5254",
+  "name": "HTML elements should have a valid language attribute",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6582",
+  "name": "Optional chaining should be preferred",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6477",
+  "name": "JSX list components should have a key property",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6478",
+  "name": "React components should not be nested",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6479",
+  "name": "JSX list components should not use array indexes as key",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6569",
+  "name": "Unnecessary type constraints should be removed",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6590",
+  "name": "\"as const\" assertions should be preferred",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S7653",
+  "name": "Output bindings should not be aliased",
+  "imp": "M:BLOCKER",
+  "params": {}
+ },
+ {
+  "id": "S7654",
+  "name": "The \"outputs\" metadata property should not be used in Angular components and directives",
+  "imp": "M:BLOCKER",
+  "params": {}
+ },
+ {
+  "id": "S7655",
+  "name": "Angular classes should implement lifecycle interfaces for their lifecycle methods",
+  "imp": "M:BLOCKER",
+  "params": {}
+ },
+ {
+  "id": "S6440",
+  "name": "React Hooks should be properly called",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S7656",
+  "name": "Angular Pipes should implement PipeTransform interface",
+  "imp": "M:BLOCKER,R:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S4140",
+  "name": "Sparse arrays should not be created with extra commas",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S7650",
+  "name": "Components and directives should not use the \"inputs\" metadata property",
+  "imp": "M:BLOCKER",
+  "params": {}
+ },
+ {
+  "id": "S7651",
+  "name": "Output bindings should not be named as standard DOM events",
+  "imp": "M:BLOCKER",
+  "params": {}
+ },
+ {
+  "id": "S7652",
+  "name": "Output bindings should not be named \"on\" or prefixed with \"on\"",
+  "imp": "M:BLOCKER",
+  "params": {}
+ },
+ {
+  "id": "S6441",
+  "name": "Unused methods of React components should be removed",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6578",
+  "name": "Enum values should be unique",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6572",
+  "name": "Enum member values should be either all initialized or none",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S4275",
+  "name": "Getters and setters should access the expected fields",
+  "imp": "R:HIGH",
+  "params": {
+   "allowImplicit": "false"
+  }
+ },
+ {
+  "id": "S7724",
+  "name": "ESLint disable comments should specify which rules to disable",
+  "imp": "M:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S7725",
+  "name": "Getters and setters should not recursively access the same property",
+  "imp": "M:HIGH,R:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S7721",
+  "name": "Functions should be moved to the highest possible scope",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S7729",
+  "name": "Array method callbacks should not use the \"thisArg\" parameter",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S7753",
+  "name": "\"indexOf()\" and \"lastIndexOf()\" should be used instead of \"findIndex()\" and \"findLastIndex()\" for simple equality searches",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S7639",
+  "name": "Wallet phrases should not be hard-coded",
+  "imp": "S:BLOCKER",
+  "params": {}
+ },
+ {
+  "id": "S6437",
+  "name": "Credentials should not be hard-coded",
+  "imp": "S:BLOCKER",
+  "params": {}
+ },
+ {
+  "id": "S7750",
+  "name": "Array methods \".find()\" and \".findLast()\" should be preferred over \".filter()\" for single element retrieval",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S7751",
+  "name": "Array flattening should use the native \"flat()\" method",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S7767",
+  "name": "Bitwise operators should not be used to truncate numbers",
+  "imp": "M:HIGH,R:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S7768",
+  "name": "Modern DOM manipulation methods should be used instead of legacy alternatives",
+  "imp": "M:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S7734",
+  "name": "Default imports and exports should use the dedicated syntax",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S7737",
+  "name": "Objects should not be used as default parameters",
+  "imp": "R:MEDIUM,M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S7760",
+  "name": "Default parameters should be used instead of reassigning parameters with literal fallback values",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S7761",
+  "name": "Data attributes should be accessed using \".dataset\"",
+  "imp": "M:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S7762",
+  "name": "DOM nodes should be removed using \"remove()\" instead of \"removeChild()\"",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S7733",
+  "name": "HTTP GET and HEAD requests should not include a request body",
+  "imp": "R:MEDIUM,M:LOW",
+  "params": {}
+ },
+ {
+  "id": "S7739",
+  "name": "Objects should not have a \"then\" property",
+  "imp": "M:MEDIUM,R:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S7742",
+  "name": "Polyfills should not be used when native support is available in target environments",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S7746",
+  "name": "Promise.resolve() and Promise.reject() should not be used in async functions or promise callbacks",
+  "imp": "M:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S7740",
+  "name": "Variables should not be assigned the value of \"this\"",
+  "imp": "M:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S7790",
+  "name": "Templates should not be constructed dynamically",
+  "imp": "M:LOW,S:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S7772",
+  "name": "Node.js built-in modules should be imported using the \"node:\" protocol",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S7774",
+  "name": "Methods should be accessed from prototypes, not instances",
+  "imp": "M:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S7776",
+  "name": "Arrays used only for existence checks should be Sets",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S7773",
+  "name": "Number static methods and properties should be preferred over global equivalents",
+  "imp": "R:MEDIUM,M:LOW",
+  "params": {}
+ },
+ {
+  "id": "S7785",
+  "name": "Top-level await should be preferred over wrapped async operations",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S7783",
+  "name": "\"trimLeft()\" and \"trimRight()\" should be replaced with \"trimStart()\" and \"trimEnd()\"",
+  "imp": "M:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S1134",
+  "name": "Track uses of \"FIXME\" tags",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S2589",
+  "name": "Boolean expressions should not be gratuitous",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S4524",
+  "name": "\"default\" clauses should be last",
+  "imp": "M:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S5850",
+  "name": "Alternatives in regular expressions should be grouped when used with anchors",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S5856",
+  "name": "Regular expressions should be syntactically valid",
+  "imp": "R:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S5973",
+  "name": "Tests should be stable",
+  "imp": "R:MEDIUM,M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S2201",
+  "name": "Return values from functions without side effects should not be ignored",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S2234",
+  "name": "Parameters should be passed in the correct order",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S2598",
+  "name": "File uploads should be restricted",
+  "imp": "S:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S3531",
+  "name": "Generators should explicitly \"yield\" a value",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S4621",
+  "name": "Union and intersection types should not include duplicated constituents",
+  "imp": "M:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S4623",
+  "name": "\"undefined\" should not be passed as the value of optional parameters",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S4624",
+  "name": "Template literals should not be nested",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S5860",
+  "name": "Names of regular expressions named groups should be used",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S5863",
+  "name": "Assertions should not be given twice the same argument",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S5868",
+  "name": "Unicode Grapheme Clusters should be avoided inside regex character classes",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S5869",
+  "name": "Character classes in regular expressions should not contain the same character twice",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6958",
+  "name": "Literals should not be used as functions",
+  "imp": "R:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S6959",
+  "name": "\"Array.reduce()\" calls should include an initial value",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S1119",
+  "name": "Labels should not be used",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S1121",
+  "name": "Assignments should not be made from within sub-expressions",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S1479",
+  "name": "\"switch\" statements should not have too many \"case\" clauses",
+  "imp": "M:MEDIUM",
+  "params": {
+   "maximum": "30"
+  }
+ },
+ {
+  "id": "S2681",
+  "name": "Multiline blocks should be enclosed in curly braces",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S2692",
+  "name": "\"indexOf\" checks should not be for positive numbers",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S2699",
+  "name": "Tests should include assertions",
+  "imp": "M:BLOCKER",
+  "params": {}
+ },
+ {
+  "id": "S3415",
+  "name": "Assertion arguments should be passed in the correct order",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S4634",
+  "name": "Shorthand promises should be used",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S5843",
+  "name": "Regular expressions should not be too complicated",
+  "imp": "M:MEDIUM",
+  "params": {
+   "threshold": "20"
+  }
+ },
+ {
+  "id": "S5958",
+  "name": "Tests should check which exception is thrown",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S3358",
+  "name": "Ternary operators should not be nested",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S2392",
+  "name": "Variables should be used in the blocks where they are declared",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S3699",
+  "name": "The return value of void functions should not be used",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S4335",
+  "name": "Type intersections should use meaningful types",
+  "imp": "R:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S5542",
+  "name": "Encryption algorithms should be used with secure mode and padding scheme",
+  "imp": "S:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S5547",
+  "name": "Cipher algorithms should be robust",
+  "imp": "S:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S5659",
+  "name": "JWT should be signed and verified with strong cipher algorithms",
+  "imp": "S:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S5876",
+  "name": "A new session should be created during user authentication",
+  "imp": "S:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S2004",
+  "name": "Functions should not be nested too deeply",
+  "imp": "M:HIGH",
+  "params": {
+   "max": "4"
+  }
+ },
+ {
+  "id": "S2123",
+  "name": "Values should not be uselessly incremented",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S2137",
+  "name": "Special identifiers should not be bound or assigned",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S3579",
+  "name": "Array indexes should be numeric",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S4423",
+  "name": "Weak SSL/TLS protocols should not be used",
+  "imp": "S:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S4426",
+  "name": "Cryptographic keys should be robust",
+  "imp": "S:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S4782",
+  "name": "Optional property declarations should not use both '?' and 'undefined' syntax",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S1515",
+  "name": "Functions should not be defined inside loops",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S1529",
+  "name": "Bitwise operators should not be used in boolean contexts",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S1764",
+  "name": "Identical expressions should not be used on both sides of a binary operator",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S1871",
+  "name": "Two branches in a conditional structure should not have exactly the same implementation",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S1994",
+  "name": "\"for\" loop increment clauses should modify the loops' counters",
+  "imp": "M:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S2251",
+  "name": "A \"for\" loop update clause should move the counter in the right direction",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S2639",
+  "name": "Empty character classes should not be used",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S2755",
+  "name": "XML parsers should not be vulnerable to XXE attacks",
+  "imp": "S:BLOCKER",
+  "params": {}
+ },
+ {
+  "id": "S2757",
+  "name": "Non-existent operators '=+', '=-' and '=!' should not be used",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S2870",
+  "name": "\"delete\" should not be used on arrays",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S2871",
+  "name": "\"Array.prototype.sort()\" and \"Array.prototype.toSorted()\" should use a compare function",
+  "imp": "R:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S2970",
+  "name": "Assertions should be complete",
+  "imp": "M:BLOCKER",
+  "params": {}
+ },
+ {
+  "id": "S2999",
+  "name": "\"new\" should only be used with functions and classes",
+  "imp": "R:MEDIUM",
+  "params": {
+   "considerJSDoc": "false"
+  }
+ },
+ {
+  "id": "S5527",
+  "name": "Server hostnames should be verified during SSL/TLS connections",
+  "imp": "S:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S6080",
+  "name": "Disabling Mocha timeouts should be explicit",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S7059",
+  "name": "Constructors should not contain asynchronous operations",
+  "imp": "M:HIGH,R:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S1219",
+  "name": "\"switch\" statements should not contain non-case labels",
+  "imp": "M:BLOCKER",
+  "params": {}
+ },
+ {
+  "id": "S1439",
+  "name": "Only \"while\", \"do\", \"for\" and \"switch\" statements should be labelled",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S2301",
+  "name": "Methods should not contain selector parameters",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S2310",
+  "name": "Loop counters should not be assigned within the loop body",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S3516",
+  "name": "Function returns should not be invariant",
+  "imp": "M:BLOCKER",
+  "params": {}
+ },
+ {
+  "id": "S3616",
+  "name": "Comma and logical OR operators should not be used in switch cases",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S3735",
+  "name": "\"void\" should not be used",
+  "imp": "M:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S3854",
+  "name": "\"super()\" should be invoked appropriately",
+  "imp": "R:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S3972",
+  "name": "Conditionals should start on new lines",
+  "imp": "M:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S3981",
+  "name": "Collection size and array length comparisons should make sense",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S3984",
+  "name": "Errors should not be created without being thrown",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S4619",
+  "name": "\"in\" should not be used on arrays",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S4822",
+  "name": "Promise rejections should not be caught by \"try\" blocks",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S4830",
+  "name": "Server certificates should be verified during SSL/TLS connections",
+  "imp": "S:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S6092",
+  "name": "Chai assertions should have only one reason to succeed",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S125",
+  "name": "Sections of code should not be commented out",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S128",
+  "name": "Switch cases should end with an unconditional \"break\" statement",
+  "imp": "M:BLOCKER",
+  "params": {}
+ },
+ {
+  "id": "S1607",
+  "name": "Tests should not be skipped without providing a reason",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S1848",
+  "name": "Objects should not be created to be dropped immediately without being used",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S1854",
+  "name": "Unused assignments should be removed",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S1862",
+  "name": "\"if/else if\" chains and \"switch\" cases should not have the same condition",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S2819",
+  "name": "Origins should be verified during cross-origin communications",
+  "imp": "S:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S3923",
+  "name": "All branches in a conditional structure should not have exactly the same implementation",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6019",
+  "name": "Reluctant quantifiers in regular expressions should be followed by an expression that can't match the empty string",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6035",
+  "name": "Single-character alternations in regular expressions should be replaced with character classes",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6079",
+  "name": "Tests should not execute any code after \"done()\" is called",
+  "imp": "M:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S6397",
+  "name": "Character classes in regular expressions should not contain only one character",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6486",
+  "name": "JSX list components keys should match up between renders",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S2187",
+  "name": "Test files should contain at least one test case",
+  "imp": "M:BLOCKER",
+  "params": {}
+ },
+ {
+  "id": "S6426",
+  "name": "Exclusive tests should not be committed to version control",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6317",
+  "name": "AWS IAM policies should limit the scope of permissions given",
+  "imp": "S:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S6439",
+  "name": "React components should not render non-boolean condition values",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S4043",
+  "name": "Array-mutating methods should not be used misleadingly",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S4165",
+  "name": "Assignments should not be redundant",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S5256",
+  "name": "Tables should have headers",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S5257",
+  "name": "HTML \"<table>\" should not be used for layout purposes",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S5260",
+  "name": "Table cells should reference their headers",
+  "imp": "R:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S6351",
+  "name": "Regular expressions with the global flag should be used with caution",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S4143",
+  "name": "Collection elements should not be replaced unconditionally",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S4144",
+  "name": "Functions should not have identical implementations",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6323",
+  "name": "Alternation in regular expressions should not contain empty alternatives",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6324",
+  "name": "Regular expressions should not contain control characters",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6326",
+  "name": "Regular expressions should not contain multiple spaces",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6328",
+  "name": "Replacement strings should reference existing regular expression groups",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6442",
+  "name": "React's useState hook should not be used directly in the render function or body of a component",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6443",
+  "name": "React state setter function should not be called with its matching state variable",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6564",
+  "name": "Redundant type aliases should not be used",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S888",
+  "name": "Equality operators should not be used in \"for\" loop termination conditions",
+  "imp": "M:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S4030",
+  "name": "Collection contents should be used",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6331",
+  "name": "Regular expressions should not contain empty groups",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S1536",
+  "name": "Function argument names should be unique",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S3834",
+  "name": "\"new\" operator should not be used with Symbol and BigInt",
+  "imp": "R:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S2432",
+  "name": "Setters should not return values",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S2814",
+  "name": "Variables and functions should not be redeclared",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S2189",
+  "name": "Loops should not be infinite",
+  "imp": "R:BLOCKER",
+  "params": {}
+ },
+ {
+  "id": "S4125",
+  "name": "\"typeof\" expressions should only be compared to valid values",
+  "imp": "R:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S6774",
+  "name": "React components should validate prop types",
+  "imp": "R:LOW,M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S3796",
+  "name": "Callbacks of array methods should have return statements",
+  "imp": "R:BLOCKER",
+  "params": {}
+ },
+ {
+  "id": "S3686",
+  "name": "Functions should be called consistently with or without \"new\"",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S3785",
+  "name": "\"in\" should not be used with primitive types",
+  "imp": "R:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S3782",
+  "name": "Arguments to built-in functions should match documented types",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S2259",
+  "name": "Properties of variables with \"null\" or \"undefined\" values should not be accessed",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S930",
+  "name": "Function calls should not pass extra arguments",
+  "imp": "R:HIGH",
+  "params": {}
+ },
+ {
+  "id": "S1527",
+  "name": "Future reserved words should not be used as identifiers",
+  "imp": "M:BLOCKER",
+  "params": {}
+ },
+ {
+  "id": "S3403",
+  "name": "Strict equality operators should not be used with dissimilar types",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S3500",
+  "name": "\"const\" variables should not be reassigned",
+  "imp": "R:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S2703",
+  "name": "Variables should be declared explicitly",
+  "imp": "M:BLOCKER",
+  "params": {}
+ },
+ {
+  "id": "S3800",
+  "name": "Functions should always return the same type",
+  "imp": "M:MEDIUM",
+  "params": {}
+ },
+ {
+  "id": "S6827",
+  "name": "Anchors should contain accessible content",
+  "imp": "R:LOW,M:LOW",
+  "params": {}
+ },
+ {
+  "id": "S4084",
+  "name": "Media elements should have captions",
+  "imp": "R:LOW",
+  "params": {}
+ },
+ {
+  "id": "S1090",
+  "name": "iFrames must have a title",
+  "imp": "R:LOW",
+  "params": {}
+ },
+ {
+  "id": "S1077",
+  "name": "Image, area, button with image and object elements should have an alternative text",
+  "imp": "R:LOW",
+  "params": {}
+ },
+ {
+  "id": "S1082",
+  "name": "Mouse events should have corresponding keyboard events",
+  "imp": "R:LOW",
+  "params": {}
+ },
+ {
+  "id": "S7723",
+  "name": "Built-in constructors should be called consistently with or without \"new\"",
+  "imp": "R:LOW,M:LOW",
+  "params": {}
+ },
+ {
+  "id": "S7758",
+  "name": "Unicode-aware string methods should be used for proper character handling",
+  "imp": "R:LOW,M:LOW",
+  "params": {}
+ },
+ {
+  "id": "S7736",
+  "name": "Negated expressions should not be used in equality checks",
+  "imp": "R:LOW,M:LOW",
+  "params": {}
+ },
+ {
+  "id": "S7732",
+  "name": "\"instanceof\" should not be used with built-in objects",
+  "imp": "R:LOW,M:LOW",
+  "params": {}
+ },
+ {
+  "id": "S7781",
+  "name": "Strings should use \"replaceAll()\" instead of \"replace()\" with global regex",
+  "imp": "R:LOW,M:LOW",
+  "params": {}
+ },
+ {
+  "id": "S5842",
+  "name": "Repeated patterns in regular expressions should not match the empty string",
+  "imp": "R:LOW",
+  "params": {}
+ },
+ {
+  "id": "S3001",
+  "name": "\"delete\" should be used only with object properties",
+  "imp": "R:LOW",
+  "params": {}
+ },
+ {
+  "id": "S1226",
+  "name": "Initial values of parameters, caught exceptions, and loop variables should not be ignored",
+  "imp": "R:LOW",
+  "params": {}
+ },
+ {
+  "id": "S4158",
+  "name": "Empty collections should not be accessed or iterated",
+  "imp": "R:LOW",
+  "params": {}
+ },
+ {
+  "id": "S6321",
+  "name": "Administration services access should be restricted to specific IP addresses",
+  "imp": "S:LOW",
+  "params": {}
+ },
+ {
+  "id": "S1321",
+  "name": "\"with\" statements should not be used",
+  "imp": "R:LOW",
+  "params": {}
+ }
+]

@@ -1,0 +1,439 @@
+{
+  "_comment": "Sonar rules (RSPEC id) that SonarJS implements by wrapping an upstream ESLint rule. Value = [rule, options?]. Angular-only rules (S7641-S7656) and S6774 (prop-types; Sonar skips typed TS props) are intentionally omitted.",
+  "S107": [
+    "max-params",
+    {
+      "max": 7
+    }
+  ],
+  "S108": [
+    "no-empty"
+  ],
+  "S878": [
+    "no-sequences"
+  ],
+  "S905": [
+    "@typescript-eslint/no-unused-expressions"
+  ],
+  "S1068": [
+    "no-unused-private-class-members"
+  ],
+  "S1143": [
+    "no-unsafe-finally"
+  ],
+  "S1186": [
+    "@typescript-eslint/no-empty-function",
+    {
+      "allow": [
+        "arrowFunctions"
+      ]
+    }
+  ],
+  "S1314": [
+    "no-octal"
+  ],
+  "S1534": [
+    "no-dupe-keys"
+  ],
+  "S1536": [
+    "no-dupe-args"
+  ],
+  "S1656": [
+    "no-self-assign"
+  ],
+  "S1751": [
+    "no-unreachable-loop"
+  ],
+  "S1763": [
+    "no-unreachable"
+  ],
+  "S1788": [
+    "default-param-last"
+  ],
+  "S2189": [
+    "no-unmodified-loop-condition"
+  ],
+  "S2430": [
+    "new-cap",
+    {
+      "capIsNew": false
+    }
+  ],
+  "S2432": [
+    "no-setter-return"
+  ],
+  "S2685": [
+    "no-caller"
+  ],
+  "S2688": [
+    "use-isnan"
+  ],
+  "S2814": [
+    "no-redeclare"
+  ],
+  "S2933": [
+    "@typescript-eslint/prefer-readonly"
+  ],
+  "S3504": [
+    "no-var"
+  ],
+  "S3696": [
+    "no-throw-literal"
+  ],
+  "S3799": [
+    "no-empty-pattern"
+  ],
+  "S3812": [
+    "no-unsafe-negation"
+  ],
+  "S3834": [
+    "no-new-native-nonconstructor"
+  ],
+  "S3854": [
+    "constructor-super"
+  ],
+  "S4123": [
+    "@typescript-eslint/await-thenable"
+  ],
+  "S4124": [
+    "@typescript-eslint/no-misused-new"
+  ],
+  "S4125": [
+    "valid-typeof"
+  ],
+  "S4140": [
+    "no-sparse-arrays"
+  ],
+  "S4275": [
+    "getter-return"
+  ],
+  "S5254": [
+    "jsx-a11y/html-has-lang"
+  ],
+  "S6435": [
+    "react/require-render-return"
+  ],
+  "S6438": [
+    "react/jsx-no-comment-textnodes"
+  ],
+  "S6440": [
+    "react-hooks/rules-of-hooks"
+  ],
+  "S6441": [
+    "react/no-unused-class-component-methods"
+  ],
+  "S6477": [
+    "react/jsx-key"
+  ],
+  "S6478": [
+    "react/no-unstable-nested-components",
+    {
+      "allowAsProps": true
+    }
+  ],
+  "S6479": [
+    "react/no-array-index-key"
+  ],
+  "S6481": [
+    "react/jsx-no-constructed-context-values"
+  ],
+  "S6522": [
+    "no-import-assign"
+  ],
+  "S6523": [
+    "no-unsafe-optional-chaining"
+  ],
+  "S6534": [
+    "no-loss-of-precision"
+  ],
+  "S6535": [
+    "no-useless-escape"
+  ],
+  "S6544": [
+    "@typescript-eslint/no-misused-promises",
+    {
+      "checksVoidReturn": {
+        "attributes": false
+      }
+    }
+  ],
+  "S6550": [
+    "@typescript-eslint/prefer-literal-enum-member"
+  ],
+  "S6557": [
+    "@typescript-eslint/prefer-string-starts-ends-with"
+  ],
+  "S6569": [
+    "@typescript-eslint/no-unnecessary-type-constraint"
+  ],
+  "S6572": [
+    "@typescript-eslint/prefer-enum-initializers"
+  ],
+  "S6578": [
+    "@typescript-eslint/no-duplicate-enum-values"
+  ],
+  "S6582": [
+    "@typescript-eslint/prefer-optional-chain"
+  ],
+  "S6583": [
+    "@typescript-eslint/no-mixed-enums"
+  ],
+  "S6590": [
+    "@typescript-eslint/prefer-as-const"
+  ],
+  "S6638": [
+    "no-constant-binary-expression"
+  ],
+  "S6643": [
+    "no-extend-native"
+  ],
+  "S6657": [
+    "no-octal-escape"
+  ],
+  "S6660": [
+    "no-lonely-if"
+  ],
+  "S6661": [
+    "prefer-object-spread"
+  ],
+  "S6666": [
+    "prefer-spread"
+  ],
+  "S6676": [
+    "no-useless-call"
+  ],
+  "S6679": [
+    "use-isnan"
+  ],
+  "S6746": [
+    "react/no-direct-mutation-state"
+  ],
+  "S6747": [
+    "react/no-unknown-property"
+  ],
+  "S6748": [
+    "react/no-children-prop"
+  ],
+  "S6750": [
+    "react/no-render-return-value"
+  ],
+  "S6756": [
+    "react/no-access-state-in-setstate"
+  ],
+  "S6757": [
+    "react/no-this-in-sfc"
+  ],
+  "S6761": [
+    "react/no-danger-with-children"
+  ],
+  "S6763": [
+    "react/no-redundant-should-component-update"
+  ],
+  "S6766": [
+    "react/no-unescaped-entities"
+  ],
+  "S6772": [
+    "react/jsx-child-element-spacing"
+  ],
+  "S6788": [
+    "react/no-find-dom-node"
+  ],
+  "S6789": [
+    "react/no-is-mounted"
+  ],
+  "S6790": [
+    "react/no-string-refs"
+  ],
+  "S6791": [
+    "react/no-unsafe"
+  ],
+  "S6793": [
+    "jsx-a11y/aria-proptypes"
+  ],
+  "S6807": [
+    "jsx-a11y/role-has-required-aria-props"
+  ],
+  "S6811": [
+    "jsx-a11y/role-supports-aria-props"
+  ],
+  "S6819": [
+    "jsx-a11y/prefer-tag-over-role"
+  ],
+  "S6821": [
+    "jsx-a11y/aria-role"
+  ],
+  "S6822": [
+    "jsx-a11y/no-redundant-roles"
+  ],
+  "S6823": [
+    "jsx-a11y/aria-activedescendant-has-tabindex"
+  ],
+  "S6824": [
+    "jsx-a11y/aria-unsupported-elements"
+  ],
+  "S6825": [
+    "jsx-a11y/no-aria-hidden-on-focusable"
+  ],
+  "S6836": [
+    "no-case-declarations"
+  ],
+  "S6840": [
+    "jsx-a11y/autocomplete-valid"
+  ],
+  "S6841": [
+    "jsx-a11y/tabindex-no-positive"
+  ],
+  "S6842": [
+    "jsx-a11y/no-noninteractive-element-to-interactive-role"
+  ],
+  "S6843": [
+    "jsx-a11y/no-interactive-element-to-noninteractive-role"
+  ],
+  "S6844": [
+    "jsx-a11y/anchor-is-valid"
+  ],
+  "S6845": [
+    "jsx-a11y/no-noninteractive-tabindex"
+  ],
+  "S6846": [
+    "jsx-a11y/no-access-key"
+  ],
+  "S6847": [
+    "jsx-a11y/no-noninteractive-element-interactions"
+  ],
+  "S6848": [
+    "jsx-a11y/no-static-element-interactions"
+  ],
+  "S6850": [
+    "jsx-a11y/heading-has-content"
+  ],
+  "S6851": [
+    "jsx-a11y/img-redundant-alt"
+  ],
+  "S6852": [
+    "jsx-a11y/interactive-supports-focus"
+  ],
+  "S6853": [
+    "jsx-a11y/label-has-associated-control"
+  ],
+  "S6859": [
+    "import/no-absolute-path"
+  ],
+  "S6861": [
+    "import/no-mutable-exports"
+  ],
+  "S7060": [
+    "import/no-self-import"
+  ],
+  "S7721": [
+    "unicorn/consistent-function-scoping",
+    {
+      "checkArrowFunctions": false
+    }
+  ],
+  "S7724": [
+    "unicorn/no-abusive-eslint-disable"
+  ],
+  "S7725": [
+    "unicorn/no-accessor-recursion"
+  ],
+  "S7729": [
+    "unicorn/no-array-method-this-argument"
+  ],
+  "S7733": [
+    "unicorn/no-invalid-fetch-options"
+  ],
+  "S7734": [
+    "unicorn/no-named-default"
+  ],
+  "S7737": [
+    "unicorn/no-object-as-default-parameter"
+  ],
+  "S7739": [
+    "unicorn/no-thenable"
+  ],
+  "S7740": [
+    "unicorn/no-this-assignment"
+  ],
+  "S7742": [
+    "unicorn/no-unnecessary-polyfills"
+  ],
+  "S7746": [
+    "unicorn/no-useless-promise-resolve-reject"
+  ],
+  "S7750": [
+    "unicorn/prefer-array-find"
+  ],
+  "S7751": [
+    "unicorn/prefer-array-flat"
+  ],
+  "S7753": [
+    "unicorn/prefer-array-index-of"
+  ],
+  "S7760": [
+    "unicorn/prefer-default-parameters"
+  ],
+  "S7761": [
+    "unicorn/prefer-dom-node-dataset"
+  ],
+  "S7762": [
+    "unicorn/prefer-dom-node-remove"
+  ],
+  "S7767": [
+    "unicorn/prefer-math-trunc"
+  ],
+  "S7768": [
+    "unicorn/prefer-modern-dom-apis"
+  ],
+  "S7772": [
+    "unicorn/prefer-node-protocol"
+  ],
+  "S7773": [
+    "unicorn/prefer-number-properties"
+  ],
+  "S7774": [
+    "unicorn/prefer-prototype-methods"
+  ],
+  "S7776": [
+    "unicorn/prefer-set-has"
+  ],
+  "S7783": [
+    "unicorn/prefer-string-trim-start-end"
+  ],
+  "S7785": [
+    "unicorn/prefer-top-level-await"
+  ],
+  "S6827": [
+    "jsx-a11y/anchor-has-content"
+  ],
+  "S4084": [
+    "jsx-a11y/media-has-caption"
+  ],
+  "S1090": [
+    "jsx-a11y/iframe-has-title"
+  ],
+  "S1077": [
+    "jsx-a11y/alt-text"
+  ],
+  "S1082": [
+    "jsx-a11y/click-events-have-key-events"
+  ],
+  "S7723": [
+    "unicorn/new-for-builtins"
+  ],
+  "S7758": [
+    "unicorn/prefer-code-point"
+  ],
+  "S7736": [
+    "unicorn/no-negation-in-equality-check"
+  ],
+  "S7732": [
+    "unicorn/no-instanceof-builtins"
+  ],
+  "S7781": [
+    "unicorn/prefer-string-replace-all"
+  ],
+  "S1321": [
+    "no-with"
+  ]
+}
