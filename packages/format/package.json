@@ -1,7 +1,7 @@
 {
   "name": "@jaysingh86/format",
-  "version": "0.1.0",
-  "description": "Money, US-ordered dates and venue-timezone time formatting for SquadCompass apps.",
+  "version": "0.2.0",
+  "description": "Dependency-free formatting for money, US-ordered dates, timezone-correct times, distances and durations.",
   "keywords": [
     "money",
     "currency",
@@ -9,7 +9,7 @@
     "timezone",
     "formatting"
   ],
-  "license": "UNLICENSED",
+  "license": "MIT",
   "author": "Jay Singh",
   "repository": {
     "type": "git",

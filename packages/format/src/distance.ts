@@ -1,6 +1,6 @@
 /**
- * Distances, in the unit of the shift's market: miles for the US, km everywhere else.
- * The unit comes from the row being shown, never from the device locale or UI language.
+ * Distances: miles for the United States, kilometers everywhere else. The unit comes
+ * from the place being described, never from the device locale or the UI language.
  */
 
 export type DistanceUnit = 'miles' | 'km';
@@ -12,31 +12,30 @@ const METERS_PER_FOOT = 0.3048;
 
 const US_COUNTRY_NAMES: ReadonlySet<string> = new Set(['US', 'USA', 'UNITED STATES', 'UNITED STATES OF AMERICA']);
 
-/** `'miles'` for the US market, `'km'` for any other, `null` when unknown. */
-export function distanceUnitForMarket(marketId?: string | null): DistanceUnit | null {
-  if (typeof marketId !== 'string' || marketId.trim().length === 0) return null;
-  return marketId.trim().toUpperCase() === 'US' ? 'miles' : 'km';
-}
-
-/** What a shift, booking or job row can tell us about its market. */
-export interface DistanceMarketSource {
-  market_id?: string | null;
-  currency?: string | null;
+/** What a place can tell us about where it is. */
+export interface DistanceUnitSource {
+  /** ISO code (`US`, `USA`) or name (`United States`). */
   country?: string | null;
+  /** ISO 4217 code; `USD` means the United States. */
+  currency?: string | null;
 }
 
-/** The unit for a row: its market id, else its currency (`USD` = US), else its country, else `fallback`. */
-export function distanceUnitForShift(
-  source: DistanceMarketSource | null | undefined,
+/** `'miles'` for the United States, `'km'` for any other country, `null` when unknown. */
+export function distanceUnitForCountry(country?: string | null): DistanceUnit | null {
+  if (typeof country !== 'string' || country.trim().length === 0) return null;
+  return US_COUNTRY_NAMES.has(country.trim().toUpperCase()) ? 'miles' : 'km';
+}
+
+/** The unit for a place: by its country, else its currency, else `fallback`. */
+export function distanceUnitFor(
+  source: DistanceUnitSource | null | undefined,
   fallback: DistanceUnit = 'miles',
 ): DistanceUnit {
   if (!source || typeof source !== 'object') return fallback;
-  const byMarket = distanceUnitForMarket(source.market_id);
-  if (byMarket) return byMarket;
+  const byCountry = distanceUnitForCountry(source.country);
+  if (byCountry) return byCountry;
   const currency = typeof source.currency === 'string' ? source.currency.trim().toUpperCase() : '';
   if (/^[A-Z]{3}$/.test(currency)) return currency === 'USD' ? 'miles' : 'km';
-  const country = typeof source.country === 'string' ? source.country.trim().toUpperCase() : '';
-  if (country.length > 0) return US_COUNTRY_NAMES.has(country) ? 'miles' : 'km';
   return fallback;
 }
 
@@ -55,7 +54,7 @@ export function formatDistanceMeters(meters: number, unit: DistanceUnit): string
   return `${miles.toFixed(1)} mi`;
 }
 
-/** Same, for an API `distance_miles` value. */
+/** Same, for a distance already in miles. */
 export function formatDistanceMiles(miles: number, unit: DistanceUnit): string {
   return typeof miles === 'number' && Number.isFinite(miles) ? formatDistanceMeters(miles * METERS_PER_MILE, unit) : '';
 }

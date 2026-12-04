@@ -1,12 +1,11 @@
 {
-  "name": "squadcompass-shared",
+  "name": "jaysingh86-packages",
   "private": true,
-  "description": "Shared packages for the SquadCompass apps: API contracts, formatters, utilities and the Sonar pre-check.",
+  "description": "Small, dependency-free TypeScript packages: money, date and timezone formatting, everyday utilities, and a SonarQube gate pre-check.",
   "workspaces": [
     "packages/*"
   ],
   "scripts": {
-    "generate": "node scripts/generate-contracts.mjs",
     "build": "npm run build --workspaces --if-present",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "vitest run && TZ=Asia/Kolkata vitest run && TZ=UTC vitest run",

@@ -6,17 +6,17 @@ import {
   formatCents,
   formatDateOnlyUs,
   formatDistanceMeters,
-  formatHoursWorked,
+  formatHours,
   formatMoney,
   formatMoneyCompact,
   formatNaiveLocal,
   formatRate,
   formatShortDistanceMeters,
-  formatShiftTime,
+  formatTimeInZone,
   formatStoredDate,
   formatStoredTime,
   isNaiveTimestamp,
-  isOvernightShift,
+  crossesMidnight,
   naiveLocalFromUtc,
   naiveLocalToOffsetIso,
   naiveLocalToUtc,
@@ -29,7 +29,8 @@ import {
   venueDayKey,
   venueLocalDateToUtcIso,
   venueWallClockToLocalDate,
-  distanceUnitForShift,
+  distanceUnitFor,
+  distanceUnitForCountry,
 } from '../src';
 
 // A venue zone that differs from UTC and from IST, so a device-time read fails
@@ -37,9 +38,9 @@ import {
 const NY = 'America/New_York';
 
 describe('money', () => {
-  afterEach(() => setCurrencySymbolOverrides([]));
+  afterEach(() => setCurrencySymbolOverrides({}));
 
-  it('shows cents only when there are any, grouped, with the market symbol', () => {
+  it('shows cents only when there are any, grouped, with the currency symbol', () => {
     expect(formatMoney(4860, 'USD')).toBe('$4,860');
     expect(formatMoney(12.5, 'USD')).toBe('$12.50');
     expect(formatMoney(17788.44, 'INR')).toBe('₹17,788.44');
@@ -77,7 +78,7 @@ describe('money', () => {
   });
 
   it('applies an operator symbol override', () => {
-    setCurrencySymbolOverrides([{ currency: 'cad', currency_symbol: 'C$' }, { currency: 'USD', currency_symbol: '' }]);
+    setCurrencySymbolOverrides({ cad: 'C$', USD: '' });
     expect(formatMoney(1234.5, 'CAD')).toBe('C$1,234.50');
     expect(currencySymbol('CAD')).toBe('C$');
     expect(formatMoney(5, 'USD')).toBe('$5');
@@ -128,8 +129,8 @@ describe('venue time', () => {
     expect(formatStoredTime(naive, NY)).toBe('9:40 AM');
     expect(formatStoredTime('2026-09-26T13:40:00Z', NY)).toBe('9:40 AM');
     expect(formatStoredDate(naive, NY)).toBe('Sat, Sep 26, 2026');
-    expect(formatShiftTime(new Date(instant), NY)).toBe('9:40 AM EDT');
-    expect(formatShiftTime(new Date(instant), NY, { hideTimeZoneName: true })).toBe('9:40 AM');
+    expect(formatTimeInZone(new Date(instant), NY)).toBe('9:40 AM EDT');
+    expect(formatTimeInZone(new Date(instant), NY, { hideTimeZoneName: true })).toBe('9:40 AM');
   });
 
   it('answers "which day" on the venue calendar', () => {
@@ -147,9 +148,9 @@ describe('venue time', () => {
     expect(endUtc.toISOString()).toBe('2026-09-27T04:00:00.000Z');
   });
 
-  it('detects an overnight shift in the venue zone', () => {
-    expect(isOvernightShift('2026-09-26T23:00:00Z', '2026-09-27T08:00:00Z', NY)).toBe(true); // 7 PM - 4 AM
-    expect(isOvernightShift('2026-09-26T13:00:00Z', '2026-09-26T21:00:00Z', NY)).toBe(false); // 9 AM - 5 PM
+  it('detects a range that crosses midnight in the venue zone', () => {
+    expect(crossesMidnight('2026-09-26T23:00:00Z', '2026-09-27T08:00:00Z', NY)).toBe(true); // 7 PM - 4 AM
+    expect(crossesMidnight('2026-09-26T13:00:00Z', '2026-09-26T21:00:00Z', NY)).toBe(false); // 9 AM - 5 PM
   });
 
   it('round-trips a picker value through the venue wall clock', () => {
@@ -167,11 +168,14 @@ describe('venue time', () => {
 });
 
 describe('distance and duration', () => {
-  it('uses the market unit', () => {
-    expect(distanceUnitForShift({ currency: 'USD' })).toBe('miles');
-    expect(distanceUnitForShift({ currency: 'INR' })).toBe('km');
-    expect(distanceUnitForShift({ country: 'United States' })).toBe('miles');
-    expect(distanceUnitForShift(null, 'km')).toBe('km');
+  it('picks the unit from the country, then the currency', () => {
+    expect(distanceUnitFor({ currency: 'USD' })).toBe('miles');
+    expect(distanceUnitFor({ currency: 'INR' })).toBe('km');
+    expect(distanceUnitFor({ country: 'United States' })).toBe('miles');
+    expect(distanceUnitFor({ country: 'IN', currency: 'USD' })).toBe('km');
+    expect(distanceUnitFor(null, 'km')).toBe('km');
+    expect(distanceUnitForCountry('usa')).toBe('miles');
+    expect(distanceUnitForCountry('')).toBeNull();
     expect(formatDistanceMeters(7886, 'miles')).toBe('4.9 mi');
     expect(formatDistanceMeters(20, 'miles')).toBe('66 ft');
     expect(formatDistanceMeters(11_830_000, 'miles')).toBe('7,351 mi');
@@ -181,10 +185,10 @@ describe('distance and duration', () => {
     expect(formatShortDistanceMeters(200, 'ft')).toBe('660 ft');
   });
 
-  it('formats hours worked', () => {
-    expect(formatHoursWorked(0.86)).toBe('52 min');
-    expect(formatHoursWorked(1)).toBe('1 hr');
-    expect(formatHoursWorked(1.5)).toBe('1 hr 30 min');
-    expect(formatHoursWorked(-2)).toBe('0 min');
+  it('formats decimal hours', () => {
+    expect(formatHours(0.86)).toBe('52 min');
+    expect(formatHours(1)).toBe('1 hr');
+    expect(formatHours(1.5)).toBe('1 hr 30 min');
+    expect(formatHours(-2)).toBe('0 min');
   });
 });

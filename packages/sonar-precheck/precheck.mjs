@@ -277,7 +277,7 @@ const ignores = (sonarProps['sonar.issue.ignore.multicriteria'] ?? '')
   }));
 const isIgnored = (id, file) => ignores.some((ig) => (ig.rule === '*' || ig.rule === id) && ig.file.test(file));
 
-// sonar.sources limits what the server analyzes at all (the API sets `src`); with
+// sonar.sources limits what the server analyzes at all (for example `src`); with
 // none set, the scanner analyzes the whole checkout.
 const sourceDirs = (sonarProps['sonar.sources'] ?? '')
   .split(',')

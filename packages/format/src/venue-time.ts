@@ -1,8 +1,8 @@
 /**
  * Venue time.
  *
- * Every time a worker or business sees or acts on is computed in the venue's IANA
- * timezone, never the device's and never the server's.
+ * A time that belongs to a place (a store, a venue, an event) should be computed in
+ * that place's IANA timezone, never in the device's or the server's.
  *
  * A timestamp with no `Z` / offset (`2026-06-01T09:40:00`) is NAIVE: it is the venue's
  * wall clock. Never `new Date()` it; that reads the digits in the device zone. Use
@@ -151,7 +151,7 @@ export function addDaysToDayKey(key: string, days: number): string {
 
 /**
  * The UTC bounds of "today" in `tz` (UTC when `tz` is missing or invalid): local
- * midnight, using the zone's offset at noon, plus 24 hours. Same as the API's helper.
+ * midnight, using the zone's offset at noon, plus 24 hours.
  */
 export function todayBoundsInTimezone(tz: string | null | undefined, now: Date = new Date()): { startUtc: Date; endUtc: Date } {
   const zone = isValidTimezone(tz) ? tz : 'UTC';
@@ -186,7 +186,7 @@ export function formatStoredDate(value: string | null | undefined, tz?: string |
  * An instant's time in the venue zone, with a short zone suffix (`9:40 AM EDT`).
  * `hideTimeZoneName` drops the suffix. With no `tz` it uses the runtime's zone.
  */
-export function formatShiftTime(
+export function formatTimeInZone(
   value: Date | string | number,
   tz?: string | null,
   options: DateFormatOptions & { hideTimeZoneName?: boolean } = {},
@@ -197,16 +197,16 @@ export function formatShiftTime(
 }
 
 /** An instant's date in the venue zone. */
-export function formatShiftDate(value: Date | string | number, tz?: string | null, options: DateFormatOptions = {}): string {
+export function formatDateInZone(value: Date | string | number, tz?: string | null, options: DateFormatOptions = {}): string {
   if (!tz) return formatDate(value, options);
   return formatDate(value, { ...options, timeZone: tz });
 }
 
 /**
  * True when the end's time of day is on or before the start's, in the venue zone:
- * the shift crosses midnight. Equal times are a 24-hour shift, also overnight.
+ * the range crosses midnight. Equal times are a full 24 hours, which also counts.
  */
-export function isOvernightShift(start: Date | string | number, end: Date | string | number, tz?: string | null): boolean {
+export function crossesMidnight(start: Date | string | number, end: Date | string | number, tz?: string | null): boolean {
   const minutesOfDay = (value: Date | string | number): number => {
     const parts = new Intl.DateTimeFormat('en-GB', {
       hour: '2-digit',

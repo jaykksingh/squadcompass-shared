@@ -1,5 +1,5 @@
-/** Decimal hours (`0.86`) -> `51 min`, `1 hr`, `1 hr 30 min`. Non-finite or non-positive -> `0 min`. */
-export function formatHoursWorked(hours: number): string {
+/** Decimal hours (`0.86`) -> `52 min`, `1 hr`, `1 hr 30 min`. Non-finite or non-positive -> `0 min`. */
+export function formatHours(hours: number): string {
   if (!Number.isFinite(hours) || hours <= 0) return '0 min';
   const total = Math.round(hours * 60);
   const hr = Math.floor(total / 60);

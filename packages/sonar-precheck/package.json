@@ -1,6 +1,6 @@
 {
   "name": "@jaysingh86/sonar-precheck",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Predicts whether a SonarQube quality gate will pass before you merge, by linting the changed files with eslint-plugin-sonarjs and the rules SonarJS wraps.",
   "keywords": [
     "sonarqube",
@@ -9,7 +9,7 @@
     "quality-gate",
     "ci"
   ],
-  "license": "UNLICENSED",
+  "license": "MIT",
   "author": "Jay Singh",
   "repository": {
     "type": "git",

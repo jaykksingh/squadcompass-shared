@@ -1,13 +1,13 @@
 /**
  * Money display.
  *
- * One rule everywhere: the market's symbol in front, thousands grouped, and cents
+ * One rule everywhere: the currency symbol in front, thousands grouped, and cents
  * only when there are any (`$4,860`, `$12.50`, never `$4,860.00`). Pass
  * `{ cents: 'always' }` where a fixed two decimals is required (an invoice line).
  *
- * The currency is always the one the API returned for the row (the market's
- * `currency_code`, resolved on the server). These helpers only display it; never
- * derive a currency from the device locale or the UI language.
+ * Pass the currency that belongs to the amount (from your data, not the device).
+ * These helpers only display it; never derive a currency from the device locale or
+ * the UI language.
  */
 
 export type CurrencyCode = string | null | undefined;
@@ -25,17 +25,15 @@ export interface MoneyOptions {
 const symbolOverrides = new Map<string, string>();
 
 /**
- * Operator-set symbols per currency code (`CAD` -> `C$`), usually from the markets
- * API (`currency_symbol`). Replaces the whole table on each call; an empty symbol
- * leaves the automatic `Intl` glyph for that currency.
+ * Your own symbols per currency code, such as `{ CAD: 'C$' }`. Replaces the whole
+ * table on each call; an empty symbol leaves the automatic `Intl` glyph for that
+ * currency. Call with `{}` to clear.
  */
-export function setCurrencySymbolOverrides(
-  markets: ReadonlyArray<{ currency?: string | null; currency_symbol?: string | null }>,
-): void {
+export function setCurrencySymbolOverrides(overrides: Readonly<Record<string, string | null | undefined>>): void {
   symbolOverrides.clear();
-  for (const m of markets) {
-    const code = m.currency?.trim().toUpperCase();
-    const symbol = m.currency_symbol?.trim();
+  for (const [currency, rawSymbol] of Object.entries(overrides)) {
+    const code = currency.trim().toUpperCase();
+    const symbol = rawSymbol?.trim();
     if (code && symbol) symbolOverrides.set(code, symbol);
   }
 }
@@ -50,7 +48,7 @@ function render(amount: number, currency: CurrencyCode, extra: Intl.NumberFormat
   const override = symbolOverrides.get(code);
   let formatter: Intl.NumberFormat;
   try {
-    // `narrowSymbol` gives a plain `$` for every dollar market (not `CA$`), and keeps
+    // `narrowSymbol` gives a plain `$` for every dollar currency (not `CA$`), and keeps
     // distinct symbols intact: `₹`, `£`, `€`.
     formatter = new Intl.NumberFormat('en-US', {
       style: 'currency',
