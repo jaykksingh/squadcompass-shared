@@ -1,4 +1,4 @@
-# @jaykksingh/sonar-precheck
+# @jaysingh86/sonar-precheck
 
 Predicts whether a SonarQube quality gate will pass before you merge. It lints the files your branch changes with the gate's rules: SonarSource's `eslint-plugin-sonarjs`, plus the core ESLint, typescript-eslint, react, jsx-a11y, unicorn and import rules that SonarJS wraps.
 
@@ -7,7 +7,7 @@ It is built for a gate that fails on any HIGH, MEDIUM or BLOCKER issue, or on an
 ## Run it
 
 ```bash
-npm install -D @jaykksingh/sonar-precheck
+npm install -D @jaysingh86/sonar-precheck
 npx sonar-precheck                                     # this branch vs origin/development
 npx sonar-precheck --base origin/main
 npx sonar-precheck --project <sonar project key>       # also list issues already open on the server

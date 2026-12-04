@@ -1,9 +1,9 @@
-# @jaykksingh/utils
+# @jaysingh86/utils
 
 Small helpers with no runtime dependencies. They work the same in Node, the browser and React Native.
 
 ```bash
-npm install @jaykksingh/utils
+npm install @jaysingh86/utils
 ```
 
 | Area | Exports |

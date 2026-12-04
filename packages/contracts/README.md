@@ -1,13 +1,13 @@
-# @jaykksingh/contracts
+# @jaysingh86/contracts
 
 The values the SquadCompass API and its clients must agree on, generated from the API source.
 
 ```bash
-npm install @jaykksingh/contracts
+npm install @jaysingh86/contracts
 ```
 
 ```ts
-import { readBackendErrorCode, isKnownErrorCode, GATE_ERROR_CODES, TELEMETRY_CORE_FIELDS, BRAND } from '@jaykksingh/contracts';
+import { readBackendErrorCode, isKnownErrorCode, GATE_ERROR_CODES, TELEMETRY_CORE_FIELDS, BRAND } from '@jaysingh86/contracts';
 
 const code = readBackendErrorCode(error.response?.data); // 'SHIFT_FULL' | null
 if (code === GATE_ERROR_CODES.SHIFT_FULL) { /* ... */ }
