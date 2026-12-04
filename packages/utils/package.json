@@ -1,5 +1,5 @@
 {
-  "name": "@jaysingh86/utils",
+  "name": "@jaykksingh/utils",
   "version": "0.1.0",
   "description": "Small dependency-free helpers: URL and id guards, email typo hints, semver, geo and polyline, log redaction, concurrency, CSV.",
   "keywords": [

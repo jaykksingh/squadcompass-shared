@@ -1,5 +1,5 @@
 {
-  "name": "@jaysingh86/contracts",
+  "name": "@jaykksingh/contracts",
   "version": "0.1.0",
   "description": "SquadCompass API contracts: error codes, telemetry field names and brand constants, generated from the API.",
   "keywords": [

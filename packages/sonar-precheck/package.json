@@ -1,5 +1,5 @@
 {
-  "name": "@jaysingh86/sonar-precheck",
+  "name": "@jaykksingh/sonar-precheck",
   "version": "0.1.0",
   "description": "Predicts whether a SonarQube quality gate will pass before you merge, by linting the changed files with eslint-plugin-sonarjs and the rules SonarJS wraps.",
   "keywords": [

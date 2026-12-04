@@ -4,10 +4,10 @@ Shared packages for the SquadCompass apps (mobile, API, admin, business web, web
 
 | Package | What it holds |
 |---|---|
-| [`@jaysingh86/contracts`](packages/contracts) | API error codes, telemetry field names, brand constants, and `readBackendErrorCode`. Generated from the API source. |
-| [`@jaysingh86/format`](packages/format) | Money, `MM-DD-YYYY` dates, venue-timezone time, distances, hours worked. |
-| [`@jaysingh86/utils`](packages/utils) | URL and id guards, email typo hints, semver, geo and polyline, log redaction, concurrency, CSV. |
-| [`@jaysingh86/sonar-precheck`](packages/sonar-precheck) | CLI that predicts the SonarQube quality gate before a merge. |
+| [`@jaykksingh/contracts`](packages/contracts) | API error codes, telemetry field names, brand constants, and `readBackendErrorCode`. Generated from the API source. |
+| [`@jaykksingh/format`](packages/format) | Money, `MM-DD-YYYY` dates, venue-timezone time, distances, hours worked. |
+| [`@jaykksingh/utils`](packages/utils) | URL and id guards, email typo hints, semver, geo and polyline, log redaction, concurrency, CSV. |
+| [`@jaykksingh/sonar-precheck`](packages/sonar-precheck) | CLI that predicts the SonarQube quality gate before a merge. |
 
 The TypeScript packages have no runtime dependencies. They ship CommonJS, ESM and type definitions, and work in Node 18+, Next.js and React Native (Metro).
 
@@ -22,7 +22,7 @@ The tests run three times: in your own timezone, in `Asia/Kolkata` and in `UTC`.
 
 ## Regenerate the contracts
 
-`@jaysingh86/contracts` is copied from the API, never edited by hand:
+`@jaykksingh/contracts` is copied from the API, never edited by hand:
 
 ```bash
 npm run generate -- --backend ../gigshift-backend-api

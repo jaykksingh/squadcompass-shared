@@ -1,9 +1,9 @@
-# @jaysingh86/format
+# @jaykksingh/format
 
 Formatting with no runtime dependencies, for money, dates and venue-timezone time.
 
 ```bash
-npm install @jaysingh86/format
+npm install @jaykksingh/format
 ```
 
 ## Money
